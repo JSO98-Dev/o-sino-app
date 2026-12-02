@@ -2,6 +2,27 @@
  "edicoes": [
   {
    "v": 1,
+   "d": "2026-12-02",
+   "t": "diario",
+   "n": 67,
+   "s": [
+    "https://lh3.googleusercontent.com/d/1kj-WoNIXjaEXCqqQDeK3ZRYV8GlCo4Zt",
+    "https://lh3.googleusercontent.com/d/1_FZfJUYrH8hE2fk5PtFTMMdCAJU1uMMN",
+    "https://lh3.googleusercontent.com/d/1QLSGf39cLh2qxalPuOUwruvrxUTWFXpj",
+    "https://lh3.googleusercontent.com/d/1fE5SvCMFIyGyz7r2CFOL1yUlAt9QAyQ9",
+    "https://lh3.googleusercontent.com/d/1ktSkrBVInxL03PD1RoCo5lZjekxHWxWT",
+    "https://lh3.googleusercontent.com/d/1zWtHazjxSwB1aPq76TFwk-1JhqcAlKRV",
+    "https://lh3.googleusercontent.com/d/1_g1I_qc81L9BUDptzVQGOwQI0BiRfBx0",
+    "https://lh3.googleusercontent.com/d/1FpEZ97nBAOSG9-chq2F7jmOKmG5aRQpc"
+   ],
+   "st": "https://lh3.googleusercontent.com/d/136z9LcobB00CbBdiCxWhPHTG7ucV_Y8B",
+   "l": "Ibovespa cai 2,08% sem medidas de Trabuco\n\nIbovespa fecha a 174.631 pontos e dólar sobe a R$ 5,587; DI Jan/28 vai a 13,62%.\nPIB do 3º trimestre sai às 9h; mediana do mercado aponta queda de 0,2%, a primeira desde 2021.\nIrã diz que três petroleiros atingiram minas em Ormuz, sem confirmação independente; Brent a US$ 95.\n\nPara você: juros longos em alta encarecem crédito e mexem no Tesouro prefixado, e o petróleo mais caro pressiona a gasolina e a inflação.\n\nMercados, manchetes, análise e agenda no carrossel.\nSalve para consultar e mande para quem investe.\n\n#mercadofinanceiro #ibovespa #economia #dolar #investimentos",
+   "m": "Ibovespa cai 2,08% sem medidas de Trabuco",
+   "criado": "2026-12-02T06:16:00-03:00",
+   "sv": "https://jso98-dev.github.io/o-sino-app/midia/2026-12-02-story.mp4"
+  },
+  {
+   "v": 1,
    "d": "2026-12-01",
    "t": "fechamento",
    "n": 66,
@@ -743,6 +764,7 @@
   "10IOCTC9txzyw6Nr32iJ8aYZvM256QufH",
   "11LIMcBvyuhCpkqnWFT0Co-_zVuxvas2-",
   "12wrRXL3Edc4FQJcpKWfUMpTcuHqhrGJD",
+  "13C2MCl4VeD-pXWDKmsXcw4iQhQ3f3ycU",
   "14BOlqwpASCaAykKDG2GVw7F6n3UdBoyA",
   "14SwxM-HnR-s3whUsHkFkWAj_nEpoHyfC",
   "15AzoplOWtNwBcg4rYlrSSbNb1VSKxhLk",
