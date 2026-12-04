@@ -1,0 +1,23 @@
+name: Madrugada
+on:
+  schedule:
+    - cron: '47,57 8 * * 1-5'
+    - cron: '7 9 * * 1-5'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: madrugada
+jobs:
+  coletar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 .github/madrugada.py
+      - run: |
+          git add dados/madrugada.json
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Madrugada"
+          git pull --rebase -q origin main && git push
