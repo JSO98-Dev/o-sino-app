@@ -1,0 +1,65 @@
+{
+ "gerado_em": "2026-12-04T06:32:06-03:00",
+ "itens": [
+  {
+   "ativo": "S&P 500 futuro",
+   "simbolo": "ES=F",
+   "erro": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "ativo": "Nasdaq 100 futuro",
+   "simbolo": "NQ=F",
+   "erro": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "ativo": "Stoxx 600",
+   "simbolo": "^STOXX",
+   "erro": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "ativo": "DAX",
+   "simbolo": "^GDAXI",
+   "erro": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "ativo": "Nikkei 225",
+   "simbolo": "^N225",
+   "erro": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "ativo": "Hang Seng",
+   "simbolo": "^HSI",
+   "erro": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "ativo": "Xangai",
+   "simbolo": "000001.SS",
+   "erro": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "ativo": "Brent",
+   "simbolo": "BZ=F",
+   "erro": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "ativo": "Ouro",
+   "simbolo": "GC=F",
+   "erro": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "ativo": "Treasury 10 anos",
+   "simbolo": "^TNX",
+   "erro": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "ativo": "Dólar/Real",
+   "simbolo": "BRL=X",
+   "erro": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "ativo": "EWZ",
+   "simbolo": "EWZ",
+   "erro": "HTTP Error 429: Too Many Requests"
+  }
+ ]
+}
