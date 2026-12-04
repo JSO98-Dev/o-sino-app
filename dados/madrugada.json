@@ -1,65 +1,142 @@
 {
- "gerado_em": "2026-12-04T06:32:06-03:00",
+ "gerado_em": "2026-12-04T06:34:46-03:00",
  "itens": [
   {
    "ativo": "S&P 500 futuro",
-   "simbolo": "ES=F",
-   "erro": "HTTP Error 429: Too Many Requests"
+   "simbolo": "@SP.1",
+   "valor": "7.344,75 pts",
+   "var": "−0,95%",
+   "hora": "06h24",
+   "data_hora": "2026-12-04T06:24-03:00",
+   "sessao": "agora",
+   "fech_anterior": "7,415.50",
+   "fonte": "CNBC",
+   "url": "https://www.cnbc.com/quotes/%40SP.1"
   },
   {
    "ativo": "Nasdaq 100 futuro",
-   "simbolo": "NQ=F",
-   "erro": "HTTP Error 429: Too Many Requests"
+   "simbolo": "@ND.1",
+   "valor": "27.081,00 pts",
+   "var": "−2,08%",
+   "hora": "06h24",
+   "data_hora": "2026-12-04T06:24-03:00",
+   "sessao": "agora",
+   "fech_anterior": "27,656.50",
+   "fonte": "CNBC",
+   "url": "https://www.cnbc.com/quotes/%40ND.1"
   },
   {
    "ativo": "Stoxx 600",
-   "simbolo": "^STOXX",
-   "erro": "HTTP Error 429: Too Many Requests"
+   "simbolo": ".STOXX",
+   "valor": "655,92 pts",
+   "var": "−0,11%",
+   "hora": "06h19",
+   "data_hora": "2026-12-04T06:19-03:00",
+   "sessao": "agora",
+   "fech_anterior": "656.67",
+   "fonte": "CNBC",
+   "url": "https://www.cnbc.com/quotes/.STOXX"
   },
   {
    "ativo": "DAX",
-   "simbolo": "^GDAXI",
-   "erro": "HTTP Error 429: Too Many Requests"
+   "simbolo": ".GDAXI",
+   "valor": "25.833,55 pts",
+   "var": "+0,08%",
+   "hora": "06h19",
+   "data_hora": "2026-12-04T06:19-03:00",
+   "sessao": "agora",
+   "fech_anterior": "25,812.68",
+   "fonte": "CNBC",
+   "url": "https://www.cnbc.com/quotes/.GDAXI"
   },
   {
    "ativo": "Nikkei 225",
-   "simbolo": "^N225",
-   "erro": "HTTP Error 429: Too Many Requests"
+   "simbolo": ".N225",
+   "valor": "59.944,73 pts",
+   "var": "−2,70%",
+   "hora": "03h45",
+   "data_hora": "2026-12-04T03:45-03:00",
+   "sessao": "agora",
+   "fech_anterior": "61,609.90",
+   "fonte": "CNBC",
+   "url": "https://www.cnbc.com/quotes/.N225"
   },
   {
    "ativo": "Hang Seng",
-   "simbolo": "^HSI",
-   "erro": "HTTP Error 429: Too Many Requests"
+   "simbolo": ".HSI",
+   "valor": "22.272,52 pts",
+   "var": "−1,17%",
+   "hora": "05h08",
+   "data_hora": "2026-12-04T05:08-03:00",
+   "sessao": "agora",
+   "fech_anterior": "22,536.62",
+   "fonte": "CNBC",
+   "url": "https://www.cnbc.com/quotes/.HSI"
   },
   {
    "ativo": "Xangai",
-   "simbolo": "000001.SS",
-   "erro": "HTTP Error 429: Too Many Requests"
+   "simbolo": ".SSEC",
+   "valor": "3.618,69 pts",
+   "var": "−1,24%",
+   "hora": "04h00",
+   "data_hora": "2026-12-04T04:00-03:00",
+   "sessao": "agora",
+   "fech_anterior": "3,664.021",
+   "fonte": "CNBC",
+   "url": "https://www.cnbc.com/quotes/.SSEC"
   },
   {
    "ativo": "Brent",
-   "simbolo": "BZ=F",
-   "erro": "HTTP Error 429: Too Many Requests"
+   "simbolo": "@LCO.1",
+   "valor": "US$ 91,11",
+   "var": "−1,97%",
+   "hora": "06h24",
+   "data_hora": "2026-12-04T06:24-03:00",
+   "sessao": "agora",
+   "fech_anterior": "92.94",
+   "fonte": "CNBC",
+   "url": "https://www.cnbc.com/quotes/%40LCO.1"
   },
   {
    "ativo": "Ouro",
-   "simbolo": "GC=F",
-   "erro": "HTTP Error 429: Too Many Requests"
+   "simbolo": "@GC.1",
+   "valor": "US$ 3.659,40",
+   "var": "−2,96%",
+   "hora": "06h24",
+   "data_hora": "2026-12-04T06:24-03:00",
+   "sessao": "agora",
+   "fech_anterior": "3,770.90",
+   "fonte": "CNBC",
+   "url": "https://www.cnbc.com/quotes/%40GC.1"
   },
   {
    "ativo": "Treasury 10 anos",
-   "simbolo": "^TNX",
-   "erro": "HTTP Error 429: Too Many Requests"
+   "simbolo": "US10Y",
+   "valor": "5,064%",
+   "var": "−1,2 bps",
+   "hora": "06h34",
+   "data_hora": "2026-12-04T06:34-03:00",
+   "sessao": "agora",
+   "fech_anterior": "5.076%",
+   "fonte": "CNBC",
+   "url": "https://www.cnbc.com/quotes/US10Y"
   },
   {
    "ativo": "Dólar/Real",
-   "simbolo": "BRL=X",
-   "erro": "HTTP Error 429: Too Many Requests"
+   "simbolo": "BRL=",
+   "valor": "R$ 5,6603",
+   "var": "+0,00%",
+   "hora": "04h26",
+   "data_hora": "2026-12-04T04:26-03:00",
+   "sessao": "agora",
+   "fech_anterior": "5.6601",
+   "fonte": "CNBC",
+   "url": "https://www.cnbc.com/quotes/BRL%3D"
   },
   {
    "ativo": "EWZ",
    "simbolo": "EWZ",
-   "erro": "HTTP Error 429: Too Many Requests"
+   "erro": "time data '2026-12-0312-03' does not match format '%Y-%m-%dT%H:%M:%S%z'"
   }
  ]
 }
