@@ -36,6 +36,8 @@ def sinal(v, casas=2, suf="%"):
 
 
 def hora(iso):
+    if len(iso) == 10:  # só a data: fechamento daquele dia (18h de Brasília)
+        return datetime.strptime(iso, "%Y-%m-%d").replace(hour=18, tzinfo=BRT)
     return datetime.strptime(iso[:19] + iso[-5:], "%Y-%m-%dT%H:%M:%S%z").astimezone(BRT)
 
 
