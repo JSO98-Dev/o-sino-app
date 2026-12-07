@@ -2,6 +2,27 @@
  "edicoes": [
   {
    "v": 1,
+   "d": "2026-12-07",
+   "t": "diario",
+   "n": 70,
+   "s": [
+    "https://lh3.googleusercontent.com/d/1d39ChQvPvPyxE3ggx8DsaEU9VVNXDiMx",
+    "https://lh3.googleusercontent.com/d/1EW7cOp5Q1vvRYYk-uO3ZdTdcBwJyxouy",
+    "https://lh3.googleusercontent.com/d/1Zpr3w-paa889uZJrfgjG0QLXIghaH9Ev",
+    "https://lh3.googleusercontent.com/d/1p2UoIKu0-Pe695_OsYbavLfQwYbPCkWy",
+    "https://lh3.googleusercontent.com/d/14g1Z3zb07AuTp2NC8peX1vWuxQG2oMuM",
+    "https://lh3.googleusercontent.com/d/1VTzbHygO5RGE9ednRUkUFJOACPRmVP72",
+    "https://lh3.googleusercontent.com/d/1jRYJBabVMaeApQLPCfb4H6fdKwVd0Dk8",
+    "https://lh3.googleusercontent.com/d/1RKsVpMgObCuidtx-Lu-VsfWaSjUahxGU"
+   ],
+   "st": "https://lh3.googleusercontent.com/d/1nKOj8SB8hWFV8ohaMG8VHzpRoqzJQBdI",
+   "l": "Pacote fiscal na semana do Copom; dólar a R$ 5,708\n\nDólar fecha sexta a R$ 5,7084, quinta alta seguida, à espera da segunda etapa do ajuste fiscal.\nNvidia cai 7,8% e Nasdaq perde 2,37%; Brent volta a US$ 93 na madrugada com Ormuz fechado.\nFed e Copom decidem os juros na quarta (9/12).\n\nPara você: dólar e juros futuros em alta encarecem importados e viagens e mantêm o Tesouro prefixado pagando mais; petróleo acima de US$ 90 pressiona a gasolina.\n\nMercados, manchetes, análise e agenda no carrossel.\nSalve para consultar e mande para quem investe.\n\n#mercadofinanceiro #ibovespa #economia #dolar #investimentos",
+   "m": "Pacote fiscal na semana do Copom; dólar a R$ 5,708",
+   "criado": "2026-12-07T06:12:00-03:00",
+   "sv": "https://jso98-dev.github.io/o-sino-app/midia/2026-12-07-story.mp4"
+  },
+  {
+   "v": 1,
    "d": "2026-12-06",
    "t": "domingo",
    "n": 9,
@@ -935,6 +956,7 @@
   "1Z1JFERjLdHuOFnY8RONnWY0_kjkn5zGP",
   "1ZYiA1UYR7tL5gEsupbo3ky_dArmtoV41",
   "1Zhfq0ekJs2JD7WxFZzEuwhjWjcNa188x",
+  "1ZwwYsYuDUWSztb6P1gq8I3vIbp0w1Ovl",
   "1b6JA5ywWWDXjLOaBzS8dWwNT6noHhR9t",
   "1d_ggIMEaAFnEQvuFcLsWg4TqZUghPqrN",
   "1eGlmHegyCUJ0gRpqhdqX9FrU7RNO0bAe",
