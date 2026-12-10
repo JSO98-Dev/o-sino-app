@@ -2,6 +2,27 @@
  "edicoes": [
   {
    "v": 1,
+   "d": "2026-12-10",
+   "t": "diario",
+   "n": 73,
+   "s": [
+    "https://lh3.googleusercontent.com/d/1RufWdhRLjSaUG-GTR9JB9WB67yNsnSWs",
+    "https://lh3.googleusercontent.com/d/1hFKobxmbcYyVTfSDy5zs1WMODi6urbM4",
+    "https://lh3.googleusercontent.com/d/1xsrkYBRZviIxD07tLSCZFf-Yu0NskcZg",
+    "https://lh3.googleusercontent.com/d/1KFLfjONzSm6vvgghAY7Sg4R4RK1givId",
+    "https://lh3.googleusercontent.com/d/1vB5cuoYRNQX1V8rE1L9FHqDXhig8EW2i",
+    "https://lh3.googleusercontent.com/d/12fA-DRTxvoFJ5dbEa9ER68CDeHgroAV2",
+    "https://lh3.googleusercontent.com/d/1n_OqgeEtr9ePT1fZaqniOvC0KJbXBS1y",
+    "https://lh3.googleusercontent.com/d/1oNvYwIM69bnmBQH5OS-kvWctZqpWzK3A"
+   ],
+   "st": "https://lh3.googleusercontent.com/d/1ApxdxVtKM885OTwnnqYduvEkSNs1ccp6",
+   "l": "Copom mantém Selic em 13,75% e reforça tom duro\n\nFed sobe os juros para 4,00%–4,25% e projeta mais duas altas em 2027.\nIbovespa sobe 0,23%, a 168.112 pts, e interrompe seis quedas; dólar cai 0,70%, a R$ 5,6843.\nFuturos em Nova York caem antes da inflação americana de novembro, às 10h30.\n\nPara você: com a Selic parada em 13,75% e sinal de juros altos por mais tempo, Tesouro Selic e CDBs seguem rendendo bem, e o crédito continua caro.\n\nMercados, manchetes, análise e agenda no carrossel.\nSalve para consultar e mande para quem investe.\n\n#mercadofinanceiro #ibovespa #economia #dolar #investimentos",
+   "m": "Copom mantém Selic em 13,75% e reforça tom duro",
+   "criado": "2026-12-10T06:15:29-03:00",
+   "sv": "https://jso98-dev.github.io/o-sino-app/midia/2026-12-10-story.mp4"
+  },
+  {
+   "v": 1,
    "d": "2026-12-09",
    "t": "fechamento",
    "n": 72,
@@ -1084,6 +1105,7 @@
   "1d_ggIMEaAFnEQvuFcLsWg4TqZUghPqrN",
   "1eGlmHegyCUJ0gRpqhdqX9FrU7RNO0bAe",
   "1eNqfL-KHs08E2wCASvNupCMpRA8t_SEU",
+  "1eYYiH79W18OcVP23MBIhGXM6ENachbJg",
   "1i5yLTHrt4v6ytE-xbtVfgd2xgd__5vbd",
   "1j6Zd4dheXE-41aNW8ki3m-fuMKn1x8PL",
   "1lBTu85Yf3myXl_5iayQLEWM7YPc0vPxG",
