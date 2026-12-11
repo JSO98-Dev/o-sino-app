@@ -2,6 +2,27 @@
  "edicoes": [
   {
    "v": 1,
+   "d": "2026-12-11",
+   "t": "diario",
+   "n": 74,
+   "s": [
+    "https://lh3.googleusercontent.com/d/1mB7a2Zhr5AB_wa9ZVaF3sjZaenUnbD96",
+    "https://lh3.googleusercontent.com/d/1JnpLLqN6tDJauRu1nFQnn-BXZAozaB1s",
+    "https://lh3.googleusercontent.com/d/1rcJMq9v4mMo2W2MPkGPzPoyWJfAeDW_3",
+    "https://lh3.googleusercontent.com/d/1beX009DDtgWb0gktevqN-pQtbLbgr6E0",
+    "https://lh3.googleusercontent.com/d/1Q-g8nBU01rIu8sw7W13YqzVjXPYJ2Sas",
+    "https://lh3.googleusercontent.com/d/1tJt-NwrVAowPMzn7LSXmQixjdPVsChPz",
+    "https://lh3.googleusercontent.com/d/1ZUBkEMn2fRy8Z5W4AmLy7nxgOIrFWf5e",
+    "https://lh3.googleusercontent.com/d/1or9KThOc2YZMY7BAf1_CiBlMRC_ppbdL"
+   ],
+   "st": "https://lh3.googleusercontent.com/d/1-uN80c1-F3Z7WJOaD_jJBDDTPfKRx7-K",
+   "l": "Wall Street cai quase 3% com dúvida sobre IA\n\nS&P 500 recua 2,91% e Nasdaq 3,03%; Nvidia cai 5,46% com dúvida sobre financiamento de data centers.\nIbovespa cai 1,40%, a 165.764 pontos, e o dólar sobe 1,72%, a R$ 5,78.\nÁsia em queda na madrugada e Brent a US$ 86; IPCA de novembro sai às 9h.\n\nPara você: dólar mais alto encarece importados e viagens; um IPCA baixo hoje pode aliviar os juros do Tesouro e do crédito.\n\nMercados, manchetes, análise e agenda no carrossel.\nSalve para consultar e mande para quem investe.\n\n#mercadofinanceiro #ibovespa #economia #dolar #investimentos\n",
+   "m": "Wall Street cai quase 3% com dúvida sobre IA",
+   "criado": "2026-12-11T06:20:00-03:00",
+   "sv": "https://jso98-dev.github.io/o-sino-app/midia/2026-12-11-story.mp4"
+  },
+  {
+   "v": 1,
    "d": "2026-12-10",
    "t": "fechamento",
    "n": 73,
@@ -1139,6 +1160,7 @@
   "1ogDYixTWviJMHRNO1Qtjxb4H2o_cmEns",
   "1ojj0UCETuZC08uXFj7zl1fVw0_uEfQOx",
   "1pQN0TK6O9a4dYOEkjj5OivFirhUiSGPb",
+  "1piH3pkU5vQQz9NmERQ_tQ36joY6LysW7",
   "1qH80Yg8LvAh4czxckqgzg3QDyiH6PX9Z",
   "1qLUywl4A2CEkp03TQIfFP_6c4hFSmzsd",
   "1qSKqHCnA9zM_rdubeU6xOoTUXXdi6sgl",
