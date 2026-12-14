@@ -2,6 +2,27 @@
  "edicoes": [
   {
    "v": 1,
+   "d": "2026-12-14",
+   "t": "diario",
+   "n": 75,
+   "s": [
+    "https://lh3.googleusercontent.com/d/1dHzbmqUmRhgG_9ZgidDzFmmTP1MzSI6H",
+    "https://lh3.googleusercontent.com/d/1B6IT-o4ggDo8bFnYEGINU765hxvOfbP0",
+    "https://lh3.googleusercontent.com/d/1gz9Z9MlMFaDLYRNplmalYBo4DxsYZd4x",
+    "https://lh3.googleusercontent.com/d/18bzRcJ_hQL5vc7l0Ekbihzqs2xLhFjZ7",
+    "https://lh3.googleusercontent.com/d/1UOx7Y4PILSV54avkJgGneYF72sp91MSy",
+    "https://lh3.googleusercontent.com/d/1cEA-JS_ORjtQ26LhDWyltNBXiO06KPGE",
+    "https://lh3.googleusercontent.com/d/1CYBOn65MD_nRjxqFxa0wBq4eksYUxIlO",
+    "https://lh3.googleusercontent.com/d/1ryJktLZIEocrTkIo6G1eXjSu5uclz9wl"
+   ],
+   "st": "https://lh3.googleusercontent.com/d/1NAB-qASWSU8OXpEzrInq178Sj0SZS20v",
+   "l": "Minas em Ormuz atingem três petroleiros\n\nIrã relata três navios em chamas no leste do estreito; sem confirmação independente. Brent sobe a US$ 85,53 na madrugada.\nIbovespa fecha sexta em 165.174 pontos e perde 3% na semana; dólar recua a R$ 5,75.\nEUA evitam paralisação: orçamento estendido até 19 de março. Oracle divulga balanço hoje à noite.\n\nPara você: petróleo de volta em alta pode adiar o alívio nos combustíveis e pressionar a inflação; com o dólar a R$ 5,75, importados e viagens seguem caros.\n\nMercados, manchetes, análise e agenda no carrossel.\nSalve para consultar e mande para quem investe.\n\n#mercadofinanceiro #ibovespa #economia #dolar #investimentos\n",
+   "m": "Minas em Ormuz atingem três petroleiros",
+   "criado": "2026-12-14T06:15:34-03:00",
+   "sv": "https://jso98-dev.github.io/o-sino-app/midia/2026-12-14-story.mp4"
+  },
+  {
+   "v": 1,
    "d": "2026-12-13",
    "t": "domingo",
    "n": 10,
@@ -1215,6 +1236,7 @@
   "1qUnl0U1T06ebIFXPywhBkJlg__WguHeF",
   "1qsq7dDn2wynB5bVRX7aT1YhMilU85b-t",
   "1rQq-cOEYzQriQfLP3lQyVSunCBIHHYlO",
+  "1rtcgTpu7CZkBgj-xOK4PGMOnBEtSvyEG",
   "1sLA9hTX2dCdKi3wxexo7OC4h_Sux2G4S",
   "1sYhla1Q5I_gsScLXGM_whWScRFuVpjFx",
   "1tupkGNKUh9Cofw9Y0A_PJK68KBOSZkNd",
