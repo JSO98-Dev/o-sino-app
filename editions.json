@@ -2,6 +2,27 @@
  "edicoes": [
   {
    "v": 1,
+   "d": "2026-12-15",
+   "t": "diario",
+   "n": 76,
+   "s": [
+    "https://lh3.googleusercontent.com/d/1ct-OSc4DEGfI1z4wW9S5PpdlIUWt8qqg",
+    "https://lh3.googleusercontent.com/d/1ba1LvVkvhUjz4Rje5CyJg3jhZKRQK4GE",
+    "https://lh3.googleusercontent.com/d/1p-UchKVplikvcsjPZ2XHmrEd1OaIZecl",
+    "https://lh3.googleusercontent.com/d/1yuezMbP4-tlC7o7GbccbN6uR2OWWCJik",
+    "https://lh3.googleusercontent.com/d/1RrBO7LPk8t0ArFU6-5K5Oo5ByDTRAKlR",
+    "https://lh3.googleusercontent.com/d/12rpcxEQrSq60q9ozjdgd5IOIR7QlsI-3",
+    "https://lh3.googleusercontent.com/d/1ZIpHJnhkdKS_1G5sDHpjm_RwLhKP3ib2",
+    "https://lh3.googleusercontent.com/d/1H8l2OXgHPf9hMRqy_jIrExP9ijrhm3HW"
+   ],
+   "st": "https://lh3.googleusercontent.com/d/1sXg3aTikrUZDLVyKfpOHYseiq1-fbXzj",
+   "l": "Ibovespa cai ao menor nível em 11 meses\n\nIbovespa recua 0,98%, a 163.550 pts, com Vale −4,33% e bancos em queda.\nOracle mostra nuvem de infraestrutura +146% e futuros de Nova York sobem 0,71% na madrugada.\nDólar fecha a R$ 5,7733 (+0,39%); ata do Copom sai às 08h e PPI americano às 10h30.\n\nPara você: com o Focus elevando a inflação de 2026 a 5,20%, juros e Tesouro seguem altos e o dólar acima de R$ 5,70 pressiona importados e viagens.\n\nMercados, manchetes, análise e agenda no carrossel.\nSalve para consultar e mande para quem investe.\n\n#mercadofinanceiro #ibovespa #economia #dolar #investimentos",
+   "m": "Ibovespa cai ao menor nível em 11 meses",
+   "criado": "2026-12-15T06:17:00-03:00",
+   "sv": "https://jso98-dev.github.io/o-sino-app/midia/2026-12-15-story.mp4"
+  },
+  {
+   "v": 1,
    "d": "2026-12-14",
    "t": "fechamento",
    "n": 75,
@@ -1196,6 +1217,7 @@
  "vistos": [
   "1-Fkkz50B3EWLfHree_HG9nP6ILUor11m",
   "10IOCTC9txzyw6Nr32iJ8aYZvM256QufH",
+  "11L3AYbnFzk1NMpquyvvuUYim849uJy-x",
   "11LIMcBvyuhCpkqnWFT0Co-_zVuxvas2-",
   "12vEn9sXtE65MegXgsbPGzHOw981fFett",
   "12wrRXL3Edc4FQJcpKWfUMpTcuHqhrGJD",
