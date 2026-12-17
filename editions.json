@@ -2,6 +2,27 @@
  "edicoes": [
   {
    "v": 1,
+   "d": "2026-12-17",
+   "t": "diario",
+   "n": 78,
+   "s": [
+    "https://lh3.googleusercontent.com/d/1kLZYgvO2X2gE3H7wSCFCbSrgxQPgoI4J",
+    "https://lh3.googleusercontent.com/d/130c8me6mPycCOu6bUzGg-YsOJQdhOIZn",
+    "https://lh3.googleusercontent.com/d/1mMr-LbBn27ZNboV_4Q-IEVYI3eAfn-bk",
+    "https://lh3.googleusercontent.com/d/1LWUqVqXvopfB_wjLN6Gf7kdfyT_e3-lU",
+    "https://lh3.googleusercontent.com/d/1ht7CapfCppuXRG2rGfxDjf7z8iLeliae",
+    "https://lh3.googleusercontent.com/d/132ric2eL32W1OhVhmTxgI3pgFIcz2eMe",
+    "https://lh3.googleusercontent.com/d/1fO-B4vbLPb8gTTku_9oPsY_EGrYpPUHN",
+    "https://lh3.googleusercontent.com/d/1w05oi8pAgzLB2DCD7hFc-k2nAsmkkxFl"
+   ],
+   "st": "https://lh3.googleusercontent.com/d/1DklCB8DE2sxN-6AhYeLX1bgGjbeRMO_R",
+   "l": "Acordo Micron–Apple reacende rali de IA\n\nS&P 500 sobe 1,17% e Nasdaq 1,48%; Micron dispara 7,9% com acordo de US$ 8,5 bi.\nIbovespa sobe 0,70%, a 163.610 pts, e interrompe quatro quedas; dólar a R$ 5,7774.\nBrent volta a US$ 86,18 (+3,62%); BCE e BoE decidem juros hoje.\n\nPara você: petróleo em alta pressiona combustíveis, e juros americanos perto de 5% mantêm o dólar firme e os juros longos elevados no Tesouro.\n\nMercados, manchetes, análise e agenda no carrossel.\nSalve para consultar e mande para quem investe.\n\n#mercadofinanceiro #ibovespa #economia #dolar #investimentos",
+   "m": "Acordo Micron–Apple reacende rali de IA",
+   "criado": "2026-12-17T06:16:31-03:00",
+   "sv": "https://jso98-dev.github.io/o-sino-app/midia/2026-12-17-story.mp4"
+  },
+  {
+   "v": 1,
    "d": "2026-12-16",
    "t": "fechamento",
    "n": 77,
@@ -1312,6 +1333,7 @@
   "1DTCBgoDLD8oOQ8BXkQL1m9Y2x1N2FA9m",
   "1DvmSND3jnC8JmTpf_mDuvQ9oekKL6xcP",
   "1E8jzhooj6_VHSeIaFPeDcqte-Wffu0Ed",
+  "1EZxm1CCHTQ2lc0meoHFh93oC-18KB-w7",
   "1FMLeJP6h2eiSNjEtG5IKtha5V7DYRZnR",
   "1HNx8IShELwtP-IyG6WqkgNCcF95WuQ3C",
   "1HYVnbo7BtrTHxZ1-qeaphX5KqgO3GhBq",
