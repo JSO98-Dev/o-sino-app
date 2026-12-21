@@ -2,6 +2,27 @@
  "edicoes": [
   {
    "v": 1,
+   "d": "2026-12-21",
+   "t": "diario",
+   "n": 80,
+   "s": [
+    "https://lh3.googleusercontent.com/d/1gFBCEJqzRJhmHYxX0JWe1eYtdqDWMqZw",
+    "https://lh3.googleusercontent.com/d/1lBFvj3WXJEeSMZj9aZwhiFG9v66-74xC",
+    "https://lh3.googleusercontent.com/d/1fyEwi_OFz5Y8XOE0dpzeOpKe1RX_dVNG",
+    "https://lh3.googleusercontent.com/d/10oo_TULqfUa0vnXzPaoPJ12kzVlXnqWE",
+    "https://lh3.googleusercontent.com/d/1Zkb6V0ZO7oo7EDg-nxD_AUOF5z90rT6S",
+    "https://lh3.googleusercontent.com/d/1_RVA9SUapyO2muTIjTpKepLlfzNIs1D6",
+    "https://lh3.googleusercontent.com/d/1X9oYQ__Lsyi_hW_OFlZdFhZi62UeMNxz",
+    "https://lh3.googleusercontent.com/d/1RggqRHTTmdqPK27zBvYCK6vcTC2ItHjd"
+   ],
+   "st": "https://lh3.googleusercontent.com/d/1BOdQ0yOkBR_rtaSgmxQ44Edo2GpJ1mRb",
+   "l": "S&P 500 tem melhor sequência de 3 dias desde abril/25\n\nWall Street fecha a semana em alta: S&P 500 +1,5% e Nasdaq +1,9% na sexta.\nDiretores do Fed sinalizam juros mais altos; Treasury de 10 anos perto de 5%.\nIbovespa estável em 165.061 pts; dólar cai a R$ 5,6592 e recua 1,58% na semana.\n\nPara você: juro americano perto de 5% mantém o dólar e os juros futuros pressionados, o que pesa no custo do crédito e sustenta taxas altas no Tesouro Direto.\n\nMercados, manchetes, análise e agenda no carrossel.\nSalve para consultar e mande para quem investe.\n\n#mercadofinanceiro #ibovespa #economia #dolar #investimentos",
+   "m": "S&P 500 tem melhor sequência de 3 dias desde abril/25",
+   "criado": "2026-12-21T06:17:00-03:00",
+   "sv": "https://jso98-dev.github.io/o-sino-app/midia/2026-12-21-story.mp4"
+  },
+  {
+   "v": 1,
    "d": "2026-12-20",
    "t": "domingo",
    "n": 11,
@@ -1464,6 +1485,7 @@
   "1fQPXboebIgAcIUsoPj9ObbOMzl0IHVCx",
   "1i5yLTHrt4v6ytE-xbtVfgd2xgd__5vbd",
   "1j6Zd4dheXE-41aNW8ki3m-fuMKn1x8PL",
+  "1jdOAPLXJQ59cq3IrCUFqMmoIdM0R3VKn",
   "1jv2AVobBM7A6XAkNdoNDeIGopKajDHo0",
   "1lBTu85Yf3myXl_5iayQLEWM7YPc0vPxG",
   "1n1xAuXB7s-LTrUHz2mqLplbbzYh72WzA",
